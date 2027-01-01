@@ -71,16 +71,7 @@
 
 ---
 
-## GitHub Activity
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Akshay09-DS&show_icons=true&theme=transparent&hide_border=true" alt="Akshay09-DS GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshay09-DS&layout=compact&theme=transparent&hide_border=true" alt="Akshay09-DS Top Languages" />
-
-</div>
-
----
 
 <div align="center">
 
