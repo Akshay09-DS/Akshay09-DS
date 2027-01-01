@@ -5,7 +5,7 @@
 **Analytical Data Pipelines · Star-Schema Warehouses · Decision-Ready BI**
 
 <p>
-  <img src="https://img.shields.io/badge/Focus-Data%20Analytics%20%26%20Engineering-2563EB?style=for-the-badge" alt="Focus: Data Analytics and Engineering" />
+  <img src="https://img.shields.io/badge/Focus-Data%20Analytics%20%26%20Engineering-2563EB?style=for-the-badge" alt="Focus: Analytics Engineering" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Internships%20%26%20Roles-16A34A?style=for-the-badge" alt="Status: Open to Internships and Roles" />
   <img src="https://img.shields.io/badge/Location-India-1E293B?style=for-the-badge" alt="Location: India" />
 </p>
