@@ -44,13 +44,13 @@
 | Layer | Tools & Libraries |
 | :--- | :--- |
 | **Languages & Querying** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-0F766E?style=flat-square) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black) |
+| **Data Processing & ML** | ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) |
 | **Storage & Modeling** | ![Parquet](https://img.shields.io/badge/Parquet-334155?style=flat-square) ![Star Schema](https://img.shields.io/badge/Star--Schema%20Modeling-475569?style=flat-square) |
 | **BI & Visualization** | ![Power BI](https://img.shields.io/badge/Power%20BI%20(.pbip)-F2C811?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-D97706?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-1D6F42?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square) |
-| **ML & Foundations** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) |
+| **Cloud** | ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square) |
 | **Workflow** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square) ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white) |
 
 ---
-
 ## Currently Focusing On
 
 * **Analytical Engineering:** Building clean, testable star-schema pipelines and SQL validation checks with DuckDB and Parquet.
